@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#080C12">
+  <title>Santosh Barkade — Freelance Developer</title>
+  <meta name="description" content="Santosh Barkade — Freelance Developer and Computer Engineering Student building reliable web applications, backend systems and AI-powered experiences.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23080C12'/%3E%3Cpath d='M9 22L23 10M9 10L23 22' stroke='%237797C7' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="image" href="./assets/portrait-hero.jpg" fetchpriority="high">
+  <link rel="modulepreload" href="./scripts/config.js">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+
+  <!-- ================= BACKGROUND ================= -->
+  <div class="bg-layer" aria-hidden="true">
+    <div class="ambient">
+      <div class="orb o1"></div>
+      <div class="orb o2"></div>
+      <div class="orb o3"></div>
+    </div>
+    <div class="light-drift"></div>
+    <canvas id="bokeh"></canvas>
+  </div>
+  <canvas class="spark-cursor" id="spark-cursor" aria-hidden="true"></canvas>
+
+  <!-- ================= NAV ================= -->
+  <nav id="nav" aria-label="Primary navigation">
+    <div class="nav-in glass">
+      <a href="#hero" class="logo" aria-label="Santosh Barkade — Home">
+        <span class="a" data-name-first>S</span><span class="b" data-name-rest>ANTOSH .BARKADE</span>
+      </a>
+      <div class="links">
+        <a href="#projects">Work<i aria-hidden="true"></i></a>
+        <a href="#about">About<i aria-hidden="true"></i></a>
+        <a href="#services">Services<i aria-hidden="true"></i></a>
+        <a href="#skills">Skills<i aria-hidden="true"></i></a>
+        <a href="#contact">Contact<i aria-hidden="true"></i></a>
+      </div>
+      <a href="#contact" class="talk glass-sapphire">Let's Talk</a>
+      <button type="button" id="navToggle" class="nav-tog glass-chip" aria-expanded="false" aria-controls="mobileNav" aria-label="Open navigation menu">
+        <span class="nav-tog-lines" aria-hidden="true"><i></i><i></i></span>
+        <span class="nav-tog-lbl">Menu</span>
+      </button>
+    </div>
+    <div id="mobileNav" class="mob-nav glass" hidden role="region" aria-label="Mobile navigation">
+      <a href="#hero" class="mob-link">Overview</a>
+      <a href="#stats" class="mob-link">At a Glance</a>
+      <a href="#projects" class="mob-link">Projects</a>
+      <a href="#about" class="mob-link">About</a>
+      <a href="#contact" class="mob-cta glass-sapphire">Let's Talk</a>
+    </div>
+  </nav>
+
+  <!-- ================= MAIN ================= -->
+  <main id="main">
+    <section id="hero" aria-labelledby="hero-heading">
+      <div class="banner-wrap">
+        <div class="banner" id="banner" role="region" aria-label="Interactive hero banner with five-shard glass portrait of Santosh Barkade">
+          <img src="./assets/portrait-hero.jpg" alt="Portrait of Santosh Barkade, Freelance Backend and Full-Stack Developer" class="hero-static-portrait" width="1024" height="576" decoding="async" fetchpriority="high">
+          <div class="hero-copy" id="heroCopy">
+            <div class="hero-copy-in">
+              <span class="kicker" data-hero data-eyebrow>FREELANCE DEVELOPER &bull; COMPUTER ENGINEERING STUDENT</span>
+              <h1 id="hero-heading" class="h1" data-hero data-name-full>SANTOSH BARKADE</h1>
+              <div class="role" data-hero data-role>
+                <span>BACKEND DEVELOPER</span><b aria-hidden="true">/</b><span>FULL-STACK DEVELOPER</span>
+              </div>
+              <p class="tag" data-hero data-tagline>Building reliable web applications, backend systems and AI-powered experiences.</p>
+              <div class="ctas" data-hero>
+                <a href="#projects" class="glow-btn">
+                  <span class="gb-txt" data-primary-cta>VIEW MY WORK</span>
+                  <span class="gb-ar" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4 12h15M13 6l6 6-6 6"/>
+                    </svg>
+                  </span>
+                </a>
+                <a href="#contact" class="btn-ghost glass hov" data-secondary-cta>LET'S WORK TOGETHER</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="wave-field wave-hero-top" aria-hidden="true">
+        <img class="wave-art" src="./assets/waves/wave-p1-top.webp" alt="" width="1500" height="520" decoding="async">
+      </div>
+      <div class="wave-field wave-hero" aria-hidden="true">
+        <img class="wave-art" src="./assets/waves/wave-p1-hero.webp" alt="" width="1500" height="520" decoding="async">
+      </div>
+      <div class="scroll-hint" aria-hidden="true"><span></span>Scroll</div>
+    </section>
+
+    <!-- ================= STATS (SECTION 02) ================= -->
+    <section id="stats" class="sec" aria-labelledby="stats-heading">
+      <div class="wave-field wave-stats" aria-hidden="true">
+        <img class="wave-art" src="./assets/waves/wave-p2-trans.webp" alt="" width="1500" height="320" loading="lazy" decoding="async">
+      </div>
+      <h2 id="stats-heading" class="stats-title" data-reveal data-stats-title>AT A GLANCE</h2>
+      <ul class="stats glass" data-reveal style="--d:.1s" data-stats-list>
+        <li class="stat-panel">
+          <div class="stat-light" aria-hidden="true"></div>
+          <div class="stat-fig"><span data-count="4" data-pad="2" aria-live="off">00</span></div>
+          <div class="stat-line" aria-hidden="true"></div>
+          <div class="stat-label">FEATURED PROJECTS</div>
+        </li>
+        <li class="stat-panel">
+          <div class="stat-light" aria-hidden="true"></div>
+          <div class="stat-fig"><span data-count="5" data-pad="2" aria-live="off">00</span></div>
+          <div class="stat-line" aria-hidden="true"></div>
+          <div class="stat-label">DEVELOPMENT SERVICES</div>
+        </li>
+        <li class="stat-panel">
+          <div class="stat-light" aria-hidden="true"></div>
+          <div class="stat-fig"><span data-count="3" data-pad="2" aria-live="off">00</span></div>
+          <div class="stat-line" aria-hidden="true"></div>
+          <div class="stat-label">CORE SPECIALIZATIONS</div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ================= PROJECTS (SECTION 03) ================= -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <div class="p-sticky">
+        <div class="wave-field wave-projects" aria-hidden="true">
+          <img class="wave-art" src="./assets/waves/wave-p1-hero.webp" alt="" width="1500" height="520" loading="lazy" decoding="async">
+        </div>
+        <div class="p-head">
+          <span class="eyebrow" data-reveal data-proj-eyebrow>Selected Work</span>
+          <h2 id="projects-heading" class="h2" data-reveal style="--d:.08s" data-proj-title>Projects.</h2>
+          <div class="bar" data-reveal style="--d:.16s" aria-hidden="true"></div>
+          <a href="#contact" class="drive-btn glass hov" data-reveal style="--d:.24s" id="driveLink">
+            <svg class="drive-ico" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M4 11h4v9H4zM10 4h4v16h-4zM16 8h4v12h-4z"/>
+            </svg>
+            <span data-proj-cta>Start a Project Inquiry</span><span class="arr" aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div class="p-scene" id="pScene"><div class="p-world" id="pWorld"></div></div>
+        <div class="p-progress" aria-hidden="true"><i id="pProg"></i></div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT / BEYOND THE INTERFACE (SECTION 04) ================= -->
+    <section id="about" class="about-sec" aria-labelledby="about-heading">
+      <div class="about-sticky">
+        <div class="wave-field wave-about" aria-hidden="true">
+          <img class="wave-art" src="./assets/waves/wave-p3-calm.webp" alt="" width="1500" height="400" loading="lazy" decoding="async">
+        </div>
+
+        <div class="about-shell">
+          <div class="about-grid">
+            <!-- ===== LEFT EDITORIAL COLUMN ===== -->
+            <div class="about-copy">
+              <div class="ab-eyebrow-wrap" data-ab-reveal>
+                <span class="ab-eyebrow">04 <span aria-hidden="true">/</span> THE DEVELOPER</span>
+                <span class="ab-eyebrow-line" aria-hidden="true"></span>
+              </div>
+
+              <h2 id="about-heading" class="ab-h2" data-ab-reveal>
+                <span class="ab-h2-top">The interface is what you see.</span>
+                <span class="ab-h2-sub">The engineering is what makes it work.</span>
+              </h2>
+
+              <div class="ab-paras" data-ab-reveal>
+                <p>I'm Santosh Barkade, an independent developer based in Pune, India. I work across interactive websites, full-stack applications and backend systems—connecting visual experiences with practical software engineering.</p>
+                <p>My approach is to understand what a product needs to accomplish, build an interface that makes sense to its users, and engineer the application logic and systems behind it.</p>
+              </div>
+
+              <ul class="ab-chips" aria-label="Developer identity">
+                <li class="ab-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m8 18-6-6 6-6"/><path d="m16 6 6 6-6 6"/><path d="m14 4-4 16"/>
+                  </svg>
+                  <span>Independent Developer</span>
+                </li>
+                <li class="ab-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 16l.9 2.1L22 19l-2.1.9L19 22l-.9-2.1L16 19l2.1-.9L19 16z"/>
+                  </svg>
+                  <span>Creative Development</span>
+                </li>
+                <li class="ab-chip">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m12 2 9 4.5-9 4.5-9-4.5L12 2z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 17.5 9 4.5 9-4.5"/>
+                  </svg>
+                  <span>Software Engineering</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- ===== RIGHT 3D ARCHITECTURAL GLASS SCULPTURE ===== -->
+            <div class="about-stage" id="aboutStage">
+              <div class="ab-sculpture" id="abSculpture" role="group" aria-label="Three-layer architectural stack: 01 Experience, 02 Application, 03 Systems">
+                <!-- Back orbital traces + local aura -->
+                <div class="ab-halo" aria-hidden="true"></div>
+                <svg class="ab-orbit ab-orbit-back" viewBox="0 0 760 640" fill="none" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="orbBackGrad" x1="0%" y1="30%" x2="100%" y2="70%">
+                      <stop offset="0%" stop-color="#58B6FF" stop-opacity="0"/>
+                      <stop offset="28%" stop-color="#8CB8FA" stop-opacity=".75"/>
+                      <stop offset="68%" stop-color="#58B6FF" stop-opacity=".55"/>
+                      <stop offset="100%" stop-color="#0A2A55" stop-opacity="0"/>
+                    </linearGradient>
+                    <radialGradient id="orbStar" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#F3F5F7" stop-opacity=".98"/>
+                      <stop offset="26%" stop-color="#58B6FF" stop-opacity=".62"/>
+                      <stop offset="100%" stop-color="#0A2A55" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                  <path d="M 68 232 C 16 122, 198 18, 466 56 C 674 86, 748 236, 668 404" stroke="rgba(88,182,255,.16)" stroke-width="2.8" stroke-linecap="round"/>
+                  <path d="M 68 232 C 16 122, 198 18, 466 56 C 674 86, 748 236, 668 404" stroke="url(#orbBackGrad)" stroke-width="1.1"/>
+                  <path d="M 52 406 C 8 346, 48 242, 168 206" stroke="rgba(88,182,255,.14)" stroke-width="2.4" stroke-linecap="round"/>
+                  <path d="M 52 406 C 8 346, 48 242, 168 206" stroke="url(#orbBackGrad)" stroke-width="1.0"/>
+                  <path d="M 556 544 C 674 514, 744 410, 692 276" stroke="url(#orbBackGrad)" stroke-width="1.05" stroke-dasharray="1.4 5.4" stroke-linecap="round"/>
+                  <circle cx="132" cy="134" r="6.5" fill="url(#orbStar)" opacity=".88"/>
+                  <circle cx="132" cy="134" r="1.4" fill="#F3F5F7"/>
+                  <circle cx="54" cy="316" r="5" fill="url(#orbStar)" opacity=".76"/>
+                  <circle cx="54" cy="316" r="1.2" fill="#F3F5F7"/>
+                </svg>
+
+                <!-- Base machined concentric dimensional platform -->
+                <div class="ab-pedestal" id="abPedestal" aria-hidden="true">
+                  <img class="ab-pedestal-img" src="./assets/about/pedestal.webp" alt="" width="1040" height="320" loading="lazy" decoding="async">
+                </div>
+
+                <!-- Central vertical optical spine connecting all layers -->
+                <div class="ab-spine" id="abSpine" aria-hidden="true">
+                  <div class="ab-spine-aura"></div>
+                  <div class="ab-spine-core"></div>
+                  <div class="ab-spine-pulse" id="abSpinePulse"></div>
+                  <span class="ab-node-flare f-top"></span>
+                  <span class="ab-node-flare f-mid"></span>
+                  <span class="ab-node-flare f-bot"></span>
+                </div>
+                <!-- Translucent optical beam transmission threading visibly through all 3 crystal slabs -->
+                <div class="ab-spine-trans" id="abSpineTrans" aria-hidden="true">
+                  <div class="ab-trans-beam"></div>
+                  <span class="ab-trans-dot d-exp"></span>
+                  <span class="ab-trans-dot d-app"></span>
+                  <span class="ab-trans-dot d-sys"></span>
+                </div>
+
+                <!-- Layer 03: SYSTEMS (Bottom slab — wider grounded layer) -->
+                <article class="ab-layer ab-layer--sys" data-layer="2" tabindex="0">
+                  <img class="ab-slab-img" src="./assets/about/slab-sys.webp" alt="" width="1080" height="310" loading="lazy" decoding="async" aria-hidden="true">
+                  <div class="ab-layer-inner">
+                    <div class="ab-layer-copy">
+                      <div class="ab-layer-head">
+                        <span class="ab-idx">03</span>
+                        <h3 class="ab-layer-ttl">SYSTEMS</h3>
+                      </div>
+                      <p class="ab-layer-desc">Data, integrations and content management</p>
+                    </div>
+                    <div class="ab-obj ab-obj-sys" aria-hidden="true">
+                      <img class="ab-obj-img" src="./assets/about/obj-sys.webp" alt="" width="540" height="260" loading="lazy" decoding="async">
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Layer 02: APPLICATION (Middle slab) -->
+                <article class="ab-layer ab-layer--app" data-layer="1" tabindex="0">
+                  <img class="ab-slab-img" src="./assets/about/slab-app.webp" alt="" width="1080" height="310" loading="lazy" decoding="async" aria-hidden="true">
+                  <div class="ab-layer-inner">
+                    <div class="ab-layer-copy">
+                      <div class="ab-layer-head">
+                        <span class="ab-idx">02</span>
+                        <h3 class="ab-layer-ttl">APPLICATION</h3>
+                      </div>
+                      <p class="ab-layer-desc">Business logic, APIs and real-time behavior</p>
+                    </div>
+                    <div class="ab-obj ab-obj-app" aria-hidden="true">
+                      <img class="ab-obj-img" src="./assets/about/obj-app.webp" alt="" width="540" height="260" loading="lazy" decoding="async">
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Layer 01: EXPERIENCE (Top slab — primary upper glass plane) -->
+                <article class="ab-layer ab-layer--exp" data-layer="0" tabindex="0">
+                  <img class="ab-slab-img" src="./assets/about/slab-exp.webp" alt="" width="1080" height="310" loading="lazy" decoding="async" aria-hidden="true">
+                  <div class="ab-layer-inner">
+                    <div class="ab-layer-copy">
+                      <div class="ab-layer-head">
+                        <span class="ab-idx">01</span>
+                        <h3 class="ab-layer-ttl">EXPERIENCE</h3>
+                      </div>
+                      <p class="ab-layer-desc">Interfaces, interaction and visual clarity</p>
+                    </div>
+                    <div class="ab-obj ab-obj-exp" aria-hidden="true">
+                      <img class="ab-obj-img" src="./assets/about/obj-exp.webp" alt="" width="440" height="290" loading="lazy" decoding="async">
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Front orbital sweep (fine sapphire filament occluding outer layer edges cleanly) -->
+                <svg class="ab-orbit ab-orbit-fg" viewBox="0 0 760 640" fill="none" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="orbFgGrad" x1="50%" y1="0%" x2="80%" y2="100%">
+                      <stop offset="0%" stop-color="#58B6FF" stop-opacity="0"/>
+                      <stop offset="30%" stop-color="#E6EFFA" stop-opacity=".95"/>
+                      <stop offset="70%" stop-color="#58B6FF" stop-opacity=".82"/>
+                      <stop offset="100%" stop-color="#0A2A55" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M 526 98 C 708 158, 750 314, 626 440" stroke="rgba(88,182,255,.20)" stroke-width="3.2" stroke-linecap="round"/>
+                  <path d="M 526 98 C 708 158, 750 314, 626 440" stroke="url(#orbFgGrad)" stroke-width="1.25"/>
+                  <circle cx="678" cy="236" r="7.5" fill="url(#orbStar)" opacity=".94"/>
+                  <circle cx="678" cy="236" r="1.5" fill="#F3F5F7"/>
+                  <circle cx="648" cy="408" r="5.5" fill="url(#orbStar)" opacity=".82"/>
+                  <circle cx="648" cy="408" r="1.2" fill="#F3F5F7"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- ===== BOTTOM INTEGRATED CREDENTIAL PANEL ===== -->
+          <div class="ab-cred-bar glass" aria-label="Education, focus, stack and contact">
+            <span class="ab-cred-glint g1" aria-hidden="true"></span>
+            <span class="ab-cred-glint g2" aria-hidden="true"></span>
+
+            <div class="ab-cred-col">
+              <div class="ab-cred-ico" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+              </div>
+              <div class="ab-cred-txt">
+                <h3 class="ab-cred-h">Education</h3>
+                <p class="ab-cred-strong">B.E. Computer Engineering</p>
+                <p class="ab-cred-sub">SKNCOE, Pune · Expected Graduation: June 2028</p>
+              </div>
+            </div>
+
+            <div class="ab-cred-col">
+              <div class="ab-cred-ico" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m8 18-6-6 6-6"/><path d="m16 6 6 6-6 6"/><path d="m14 4-4 16"/>
+                </svg>
+              </div>
+              <div class="ab-cred-txt">
+                <h3 class="ab-cred-h">Engineering Focus</h3>
+                <p class="ab-cred-line">Java · Spring Boot · REST APIs · Databases</p>
+              </div>
+            </div>
+
+            <div class="ab-cred-col">
+              <div class="ab-cred-ico" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m12 2 9 4.5-9 4.5-9-4.5L12 2z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 17.5 9 4.5 9-4.5"/>
+                </svg>
+              </div>
+              <div class="ab-cred-txt">
+                <h3 class="ab-cred-h">Full-Stack Capabilities</h3>
+                <p class="ab-cred-line">React · TypeScript · Node.js · PHP · SQL</p>
+              </div>
+            </div>
+
+            <div class="ab-cred-col ab-cred-actions">
+              <div class="ab-cred-links">
+                <a href="https://github.com/SantoshBarkade" target="_blank" rel="noopener noreferrer" class="ab-ext-link">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5A12 12 0 0 0 8.2 23.9c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/>
+                  </svg>
+                  <span>GitHub</span><span aria-hidden="true">↗</span>
+                </a>
+                <span class="ab-links-sep" aria-hidden="true"></span>
+                <a href="https://www.linkedin.com/in/santosh-barkade-468043328" target="_blank" rel="noopener noreferrer" class="ab-ext-link">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+                  </svg>
+                  <span>LinkedIn</span><span aria-hidden="true">↗</span>
+                </a>
+              </div>
+              <a href="mailto:barkade3535@gmail.com?subject=Project%20Inquiry" class="ab-cta-pill">
+                <svg class="ab-cta-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/>
+                </svg>
+                <span class="ab-cta-txt">DISCUSS A PROJECT</span>
+                <span class="ab-cta-ar" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= PROJECT DETAIL OVERLAY ================= -->
+  <div class="p-detail" id="pDetail" role="dialog" aria-modal="true" aria-labelledby="pdTitle" hidden>
+    <div class="pd-backdrop" id="pdBackdrop" aria-hidden="true"></div>
+    <div class="pd-frame">
+      <article class="pd-sheet glass" id="pdSheet">
+        <header class="pd-head">
+          <div class="pd-head-top">
+            <div class="pd-head-main">
+              <div class="pd-head-meta">
+                <span class="pd-index" id="pdIndex"></span>
+                <span class="glass-chip pd-cat" id="pdCat"></span>
+                <span class="pd-pos" id="pdPos"></span>
+              </div>
+              <h2 class="pd-title" id="pdTitle"></h2>
+            </div>
+            <button type="button" class="pd-close glass hov" id="pdClose" aria-label="Close project details">
+              <span aria-hidden="true">×</span>
+              <span class="pd-close-kbd" aria-hidden="true">ESC</span>
+            </button>
+          </div>
+        </header>
+        <div class="pd-scroll">
+          <div class="pd-grid">
+            <div class="pd-col-main">
+              <div class="pd-media">
+                <div class="pd-stage" id="pdStage">
+                  <img id="pdImg" src="" alt="" width="1440" height="810" decoding="async">
+                  <div class="qd" id="pdDemo" hidden aria-live="polite"></div>
+                </div>
+                <div class="pd-gallery" id="pdGallery" role="tablist" aria-label="Project gallery and interactive previews"></div>
+              </div>
+              <div class="pd-blocks" id="pdMain"></div>
+            </div>
+            <aside class="pd-col-side">
+              <p class="pd-lead" id="pdSummary"></p>
+              <div class="pd-blocks" id="pdSide"></div>
+            </aside>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <script type="module" src="./scripts/main.js"></script>
+</body>
+</html>
